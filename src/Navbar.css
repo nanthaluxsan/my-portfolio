@@ -1,0 +1,55 @@
+/* Keyframes for the shine animation */
+@keyframes shine {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Navbar container */
+.navbar {
+  display: flex;
+  justify-content: space-between; /* heading left, links right */
+  align-items: center;
+  padding: 16px 32px;
+  background-color: #111; /* dark background */
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+.navbar-title h1 {
+  font-size: 28px;
+  margin: 0;
+  background: linear-gradient(90deg, #ff6ec4, #00f5ff, #ffec00, #ff6ec4);
+  background-size: 300% 300%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent; /* makes text take the gradient */
+  animation: textGradient 5s ease infinite;
+}
+
+
+/* Links container */
+.nav-links {
+  display: flex;
+  gap: 16px; /* spacing between links */
+}
+
+/* Navbar item */
+.nav-item-bg {
+  display: inline-block;
+  padding: 8px 16px;
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Shiny effect on hover */
+.nav-item-bg:hover {
+  background: conic-gradient(from 0deg, #00f5ff, #000, #000, #00f5ff, #000, #000, #000, #00f5ff);
+  background-size: 300% 300%;
+  animation: shine 4s ease-out infinite;
+  color: white; /* ensures text is visible */
+}
