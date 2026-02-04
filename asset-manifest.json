@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/my-portfolio/static/css/main.1de759e4.css",
+    "main.js": "/my-portfolio/static/js/main.bb39ff63.js",
+    "static/media/my_profile.jpg": "/my-portfolio/static/media/my_profile.0a9937b6b3b5c857fac4.jpg",
+    "static/media/engineering.png": "/my-portfolio/static/media/engineering.193a73224b2146938ff8.png",
+    "static/media/data-engineer.png": "/my-portfolio/static/media/data-engineer.667979e52b17e45dd1cb.png",
+    "index.html": "/my-portfolio/index.html",
+    "main.1de759e4.css.map": "/my-portfolio/static/css/main.1de759e4.css.map",
+    "main.bb39ff63.js.map": "/my-portfolio/static/js/main.bb39ff63.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1de759e4.css",
+    "static/js/main.bb39ff63.js"
+  ]
+}
